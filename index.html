@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Momentum Clone</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 배경 -->
+  <div id="bg"></div>
+
+  <div class="container">
+
+    <!-- 시계 -->
+    <h1 id="clock">00:00:00</h1>
+
+    <!-- 로그인 -->
+    <form id="login-form">
+      <input
+        type="text"
+        placeholder="이름을 입력하세요"
+        maxlength="15"
+        required
+      />
+    </form>
+
+    <!-- 인사 -->
+    <h2 id="greeting" class="hidden"></h2>
+
+    <!-- 투두 -->
+    <form id="todo-form">
+      <input
+        type="text"
+        placeholder="할 일을 입력하세요"
+        required
+      />
+    </form>
+
+    <!-- 투두 리스트 -->
+    <ul id="todo-list"></ul>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
